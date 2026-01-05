@@ -1,0 +1,2 @@
+# GenelBot
+ALLAH
